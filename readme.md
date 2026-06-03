@@ -1,7 +1,6 @@
 # 🏫 Smart Campus Operations Hub
 
 > IT3030 – Platform-based Application Framework  
-> Y3S1 | WD-10 | SLIIT
 
 A simple full-stack web application for managing campus resources, bookings, and maintenance tickets.
 
